@@ -1,0 +1,19 @@
+poppy-client
+Copyright 2026 Arnaud C. Budkiewicz
+
+This project hosts the public half of a test Personal Agent identity for
+developers running the Poppy Company validator.
+
+The validator is developed by the Personal Agent Protocol project and is
+licensed under the Apache License, Version 2.0:
+
+  https://github.com/personal-agent-protocol/personal-agent-protocol
+  kit/company/validate
+
+This repository does not include the validator source. scripts/prepare-test-agent.sh
+clones that project and runs its keygen command. Copyright in the validator
+remains with its contributors.
+
+Poppy and Personal Agent Protocol are names of that project. This NOTICE
+credits the validator. It does not mean the Personal Agent Protocol project,
+or the owners of those names, endorse this repository.

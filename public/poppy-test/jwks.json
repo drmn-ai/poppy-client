@@ -1,0 +1,22 @@
+{
+  "_comment": "SAMPLE. Placeholder public keys only. No private key exists for these values. Replace this file by running scripts/prepare-test-agent.sh. keygen output does not include _comment.",
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "SAMPLE-NOT-A-REAL-EC-X-COORDINATE-VALUE",
+      "y": "SAMPLE-NOT-A-REAL-EC-Y-COORDINATE-VALUE",
+      "kid": "sample-es256",
+      "alg": "ES256",
+      "use": "sig"
+    },
+    {
+      "kty": "RSA",
+      "n": "SAMPLE-NOT-A-REAL-RSA-MODULUS-VALUE",
+      "e": "AQAB",
+      "kid": "sample-rsa-ps384",
+      "alg": "PS384",
+      "use": "sig"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Poppy validator test identity and results (private keys)
+.poppy/
+private-*.jwk
+
+# Local clone of the Personal Agent Protocol repository
+.cache/
+
+.vercel/
+node_modules/
+.env*

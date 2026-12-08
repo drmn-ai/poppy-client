@@ -1,0 +1,10 @@
+{
+  "_comment": "SAMPLE. Placeholder identity for example-poppy-client.vercel.app. These are not real keys. Replace this file by running scripts/prepare-test-agent.sh. keygen output does not include _comment.",
+  "client_id": "https://example-poppy-client.vercel.app/poppy-test/agent.json",
+  "client_name": "Poppy validator (test)",
+  "jwks_uri": "https://example-poppy-client.vercel.app/poppy-test/jwks.json",
+  "redirect_uris": [
+    "https://example-poppy-client.vercel.app/poppy-test/callback"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt"
+}
