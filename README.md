@@ -198,4 +198,4 @@ Hosting this identity does not mean the Personal Agent Protocol project, or the 
 
 ## License
 
-Apache License, Version 2.0. Copyright 2026 Arnaud C. Budkiewicz. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Apache License, Version 2.0. Copyright 2026 Arnaud Budkiewicz. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
